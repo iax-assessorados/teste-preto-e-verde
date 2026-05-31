@@ -1,0 +1,14 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#07100C"/>
+  <circle cx="955" cy="155" r="240" fill="#B9FF3B" opacity="0.12"/>
+  <circle cx="220" cy="525" r="290" fill="#1D5C3E" opacity="0.35"/>
+  <path d="M0 160H1200M0 280H1200M0 400H1200M0 520H1200M180 0V630M360 0V630M540 0V630M720 0V630M900 0V630M1080 0V630" stroke="#B9FF3B" stroke-opacity="0.07"/>
+  <text x="78" y="142" fill="#B9FF3B" font-family="Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="8">IAX_AGRO</text>
+  <text x="72" y="304" fill="#F4F0E7" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="-8">PRODUTO TÉCNICO</text>
+  <text x="72" y="410" fill="#F4F0E7" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="-8">NÃO PODE PARECER</text>
+  <text x="72" y="516" fill="#B9FF3B" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="-8">COMMODITY.</text>
+  <rect x="830" y="240" width="230" height="290" rx="34" fill="#F4F0E7" opacity="0.9"/>
+  <rect x="860" y="338" width="170" height="130" rx="22" fill="#07100C"/>
+  <text x="884" y="397" fill="#B9FF3B" font-family="Arial Black, Arial, sans-serif" font-size="36" font-weight="900">BIO</text>
+  <text x="884" y="438" fill="#F4F0E7" font-family="Arial Black, Arial, sans-serif" font-size="36" font-weight="900">PRIME</text>
+</svg>
